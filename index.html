@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AKMAL</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+  <!--HTML-->
+<div class="loader-wrapper">
+  <img src="photo_2025-06-21_18-26-04.jpg" alt="loading" class="center-img" />
+  <div class="loader-ring">
+    <!--JS orqali chiziqlar qo‘shiladi-->
+  </div>
+</div>
+
+<!--CSS-->
+<style>
+  .loader-wrapper {
+    position: fixed;
+    inset: 0;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+
+  .center-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 480px;
+    border-radius: 50%;
+    border: 5px solid #f71dfd;
+    object-fit: cover;
+    z-index: 2;
+    position: relative;
+  }
+
+  .loader-ring {
+    position: absolute;
+    width: 200px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: rotate 2s linear infinite;
+  }
+
+  .loader-ring div {
+    position: absolute;
+    width: 23px;
+    height: 540px;
+    background: linear-gradient(180deg, #f71dfd, #9d2cff);
+    border-radius: 7px;
+    animation: pulse 1s infinite ease-in-out;
+  }
+
+  @keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scaleY(0.5); opacity: 0.4; }
+    50% { transform: scaleY(1); opacity: 1; }
+  }
+</style>
+
+<!-- JS -->
+<script>
+  const ring = document.querySelector('.loader-ring');
+  const lineCount = 20; // chiziq soni
+
+  for (let i = 0; i < lineCount; i++) {
+    const line = document.createElement('div');
+    const angle = (360 / lineCount) * i;
+    line.style.transform = `rotate(${angle}deg) translate(0, -60px)`;
+    line.style.animationDelay = `${(i * 0.05).toFixed(2)}s`;
+    ring.appendChild(line);
+  }
+
+  window.onload = () => {
+    document.querySelector(".loader-wrapper")?.remove();
+  };
+</script>
+
+  <header class="header">
+    <h1 class="header_h1"><img class="imga" src="photo_2025-06-21_18-26-04.jpg" alt=""></h1>
+    <div class="header_h22">
+      <h2 class="header_h2">Malumot</h2>
+    <h2 class="header_h2">Do'kon</h2>
+    <h2 class="header_h2">Web o'yin</h2>
+    <h2 class="header_h2">Bog'lanish</h2>
+    </div>
+    <div class="header_i_df">
+      <div class=""><button class="header_button_polov">AKMAL ----- <i class="fa-solid fa-stroopwafel"></i></button></div>
+    <div class="header_icon_volume"><i class="fa-solid fa-volume-high"></i></div>
+    <div class="header_icon_bars"><i class="fa-solid fa-bars menu-toggle"onclick="toggleMenu()"></i>
+      <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+          <div class="logo2">AKMAL<span class="pink-dot">•</span></div>
+          <div class="close">
+            <i class="fas fa-times close-btn" onclick="toggleMenu()"></i>
+          </div>
+        </div>
+        <input type="text" placeholder="Qidirish..." class="search-box" />
+      
+        <div class="support">
+          <h3 class="pushti">Qo'llab quvvatang</h3>
+          <p class="pushti"> AKMAL — iDonate</p>
+          <p class="pushti"> AKMAL — AKMALUC</p>
+          <p class="pushti"> Strim servis uchun:<br>
+            <a class="pushti" href="#">+998930371930</a>
+          </p>
+        </div>
+      
+        <div class="problems">
+          <h3 class="pushti">Muammolar uchun</h3>
+          <p class="pushti">Yordam markazi</p>
+          <p class="pushti">Platforma yuzasidan</p>
+        </div>
+      </div></div>
+    </div>
+  </header>
+  <div class="hero-section">
+    <h1 class="pushti">Lorem ipsum dolor sit.</h1>
+    <p class="pushti">
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus corporis sit minus laboriosam officia fugit atque quis inventore harum et! 😘
+    </p>
+    <div class="buttons">
+      <a href="#" class="btn btn-fezot">AKMAL Community ↗</a>
+      <a href="#" class="btn btn-telegram">Telegram ↗</a>
+    </div>
+    <div class="rocket-container">
+      <img  src="photo_2025-06-21_00-41-26.jpg" alt="Raketa" class="rocket" />
+    </div>
+  
+    <div class="hero-section">
+      <img src="king.pn" class="sticker sticker-left" />
+      <div class="shine-star"></div>
+    </div>
+    
+  </div>
+  
+
+
+
+  <div class="wrapper">
+    <div class="carousel">
+      <div class="card">
+        <img src="ChatGPT Image 21 июн. 2025 г., 14_43_03.png" alt="Tankana Amerika" />
+        <div class="card-title">Lorem ipsum dolor</div>
+        <a href="#" class="donate-btn">Donate Qilish</a>
+      </div>
+  
+      <div class="card">
+        <img src="ChatGPT Image 21 июн. 2025 г., 14_59_47.png" alt="Tanka Tekizoq" />
+        <div class="card-title">Lorem ipsum</div>
+        <a href="#" class="donate-btn">Donate Qilish</a>
+      </div>
+  
+      <div class="card">
+        <img src="ChatGPT Image 21 июн. 2025 г., 14_56_21.png" alt="Tanka" />
+        <div class="card-title">Lorem</div>
+        <a href="#" class="donate-btn">Donate Qilish</a>
+      </div>
+  
+      <div class="card">
+        <img src="ChatGPT Image 21 июн. 2025 г., 14_36_47.png" alt="Gabriel Gonsales" />
+        <div class="card-title">Lorem ipsum dolor</div>
+        <a href="#" class="donate-btn">Donate Qilish</a>
+      </div>
+  
+      <div class="card">
+        <img src="ChatGPT Image 21 июн. 2025 г., 14_43_03.png" alt="Ronaldo" />
+        <div class="card-title">Lorem</div>
+        <a href="#" class="donate-btn">Donate Qilish</a>
+      </div>
+  
+      <div class="card">
+        <img src="ChatGPT Image 21 июн. 2025 г., 14_59_47.png" alt="Javohir Tezkor" />
+        <div class="card-title">Lorem ipsum</div>
+        <a href="#" class="donate-btn">Donate Qilish</a>
+      </div>
+  
+      <div class="card">
+        <img src="ChatGPT Image 21 июн. 2025 г., 14_36_47.png" alt="Javohir Yoroq" />
+        <div class="card-title">Lorem ipsum</div>
+        <a href="#" class="donate-btn">Donate Qilish</a>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  
+
+
+
+  <h2 class="yozuv_1_h2">Lorem ipsum dolor sit amet</h2>
+<div class="df">
+  <div class="yozuv_1_b">
+    <img class="yozuv_1_img" src="photo_2025-06-21_18-26-04.jpg" alt="">
+    <div class="yozuv_1_p"><i class="fa-solid fa-user"></i></i></div>
+  </div>
+  <div class="a"><i class="fa-solid fa-right-left fa-flip"></i></div>
+  <div class="yozuv_1_b">
+    <img class="yozuv_1_img" src="photo_2025-06-21_18-26-04.jpg" alt="">
+    <div class="yozuv_1_p"><i class="fa-solid fa-user"></i></i></div>
+  </div>
+  <div class="a"><i class="fa-solid fa-right-left fa-flip"></i></div>
+  <div class="yozuv_1_b">
+    <img class="yozuv_1_img" src="photo_2025-06-21_18-26-04.jpg" alt="">
+    <div class="yozuv_1_p"><i class="fa-solid fa-user"></i></i></div>
+  </div>
+  <div class="a"><i class="fa-solid fa-right-left fa-flip"></i></div>
+  <div class="yozuv_1_b">
+    <img class="yozuv_1_img" src="photo_2025-06-21_18-26-04.jpg" alt="">
+    <div class="yozuv_1_p"><i class="fa-solid fa-user"></i></i></div>
+  </div>
+</div>
+
+  <div class="container">
+    <div class="background-title">Top Xaridorlar</div>
+    <h2 class="title"> Katta Boylar</h2>
+  
+    <div class="users">
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+      <div class="user"><img src="photo_2025-06-21_18-26-04.jpg" alt="">Pardayev Akmal</div>
+    </div>
+  </div>
+  
+
+
+  <div class="oo">
+    <div class="product-grid">
+      <div class="card1">
+        <span class="tag">Zo‘raaa</span>
+        <span class="heart" onclick="toggleHeart(this)">
+          <i class="fa-regular fa-heart"></i>
+        </span>
+        <img class="immg" src="photo_2025-06-21_18-26-04.jpg" alt="Erkak aytdimi...">
+  
+        <div class="info">
+          <p class="price">135.000 UZS</p>
+          <h2>Erkak aytdimi...</h2>
+          <p class="author">Muallif: <strong>Akmal</strong></p>
+        </div>
+  
+        <button class="buy-button">Xarid qilish</button>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="card1">
+        <span class="tag">Zo‘raaa</span>
+        <span class="heart" onclick="toggleHeart(this)">
+          <i class="fa-regular fa-heart"></i>
+        </span>
+        <img class="immg" src="photo_2025-06-21_18-26-04.jpg" alt="Erkak aytdimi...">
+  
+        <div class="info">
+          <p class="price">135.000 UZS</p>
+          <h2>Erkak aytdimi...</h2>
+          <p class="author">Muallif: <strong>Akmal</strong></p>
+        </div>
+  
+        <button class="buy-button">Xarid qilish</button>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="card1">
+        <span class="tag">Zo‘raaa</span>
+        <span class="heart" onclick="toggleHeart(this)">
+          <i class="fa-regular fa-heart"></i>
+        </span>
+        <img class="immg" src="photo_2025-06-21_18-26-04.jpg" alt="Erkak aytdimi...">
+  
+        <div class="info">
+          <p class="price">135.000 UZS</p>
+          <h2>Erkak aytdimi...</h2>
+          <p class="author">Muallif: <strong>Akmal</strong></p>
+        </div>
+  
+        <button class="buy-button">Xarid qilish</button>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="card1">
+        <span class="tag">Zo‘raaa</span>
+        <span class="heart" onclick="toggleHeart(this)">
+          <i class="fa-regular fa-heart"></i>
+        </span>
+        <img class="immg" src="photo_2025-06-21_18-26-04.jpg" alt="Erkak aytdimi...">
+  
+        <div class="info">
+          <p class="price">135.000 UZS</p>
+          <h2>Erkak aytdimi...</h2>
+          <p class="author">Muallif: <strong>Akmal</strong></p>
+        </div>
+  
+        <button class="buy-button">Xarid qilish</button>
+      </div>
+    </div>
+  </div>
+  
+
+
+
+
+
+<div class="custom-cursor">
+  <span class="dot"></span>
+</div>
+<script>
+  const cursor = document.querySelector('.custom-cursor');
+
+  document.addEventListener('mousemove', e => {
+    cursor.style.transform = `translate(${e.clientX - 15}px, ${e.clientY - 15}px)`;
+  });
+</script>
+<!-- Scroll to Top Button -->
+<a href="#" class="scroll-top" aria-label="Yuqoriga qaytish">
+  <span class="dot"></span>
+</a>
+  <!-- VANTA kutubxonalar -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+
+<!-- Banner komponenti -->
+<div id="banner" class="banner">
+  <div class="banner-content">
+    <h1 class="h11">Hisob uchun, ariza qoldiring!</h1>
+    <div class="buttons">
+      <a href="#" class="btn">Ariza Qoldirish</a>
+      <a href="#" class="btn">Shartlar Bilan Tanishish</a>
+    </div>
+  </div>
+</div>
+
+
+
+<link rel="stylesheet" href="footer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="photo_2025-06-21_18-26-04.jpg" alt="Fezot logotipi">
+  </div>
+
+  <div class="footer-column">
+    <h3>Akmal magazin</h3>
+    <a href="#">Barcha mahsulotlar</a>
+    <a href="#">Virtual dunyolar</a>
+    <a href="#">Akmal.uz</a>
+    <a href="#">Fotosuratlar</a>
+    <a href="#">Raqamli san'at</a>
+    <a href="#">Musiqa</a>
+  </div>
+
+  <div class="footer-column">
+    <h3>Resurs</h3>
+    <a href="#">Yordam markazi</a>
+    <a href="#">Platforma holati</a>
+    <a href="#">Hamkorlar</a>
+    <a href="#">Chegirma hamjamiyati</a>
+    <a href="#">Online savdo</a>
+    <a href="#">Kashf qiling</a>
+  </div>
+
+  <div class="footer-column">
+    <h3>Hisob</h3>
+    <a href="#">Mualliflar</a>
+    <a href="#">Mening kollektsiyam</a>
+    <a href="#">Muallif profili</a>
+    <a href="#">Boshqaruv paneliga o'ting</a>
+    <a href="#">Hisoblar</a>
+    <a href="#">Muallif bo'lish</a>
+  </div>
+
+  <div class="footer-column subscribe">
+    <h3>Bizga obuna bo‘ling</h3>
+
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-twitch"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-telegram"></i></a>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="main.js"></script>
+</body>
+</html>
